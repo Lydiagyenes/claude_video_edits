@@ -1,0 +1,7 @@
+src/
+work/
+tr/
+output-raw.mp4
+public/*.mp4
+public/*.wav
+public/.hyperframes/

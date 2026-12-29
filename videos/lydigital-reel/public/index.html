@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Lydigital – Bloom reel</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#FDE7CF}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Playfair Display",serif;
+  --coral:#EE4E1E;--pink:#EC3F7C;--cream:#FFF8F1}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 1300px at 50% 45%,#FEEEDC 0%,#FDE7CF 55%,#F9DABD 100%)}
+.card{position:absolute;left:116px;top:77px;width:848px;height:1766px;object-fit:cover;border-radius:46px;
+  box-shadow:0 30px 80px rgba(160,70,40,.28),0 0 0 6px rgba(255,255,255,.55)}
+#desk{position:absolute;left:40px;top:540px;width:1000px;height:520px;object-fit:cover;border-radius:30px;
+  box-shadow:0 30px 80px rgba(160,70,40,.30),0 0 0 6px rgba(255,255,255,.6)}
+#desk-tag{position:absolute;left:0;width:1080px;top:420px;text-align:center}
+#desk-tag span{display:inline-block;font:600 34px/1 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;
+  color:#C9431E;background:rgba(255,250,244,.92);padding:16px 30px;border-radius:40px}
+#dim{position:absolute;inset:0;background:rgba(253,231,207,.55)}
+#price{position:absolute;left:0;width:1080px;top:470px;text-align:center}
+#price .box{display:inline-block;background:rgba(255,250,244,.97);border-radius:40px;padding:44px 76px 50px;
+  box-shadow:0 30px 80px rgba(160,70,40,.25)}
+#price .eb{font:600 30px/1 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#B9563A}
+#price .num{font:700 150px/1.05 "Playfair Display",serif;margin-top:18px;display:inline-block;
+  background:linear-gradient(90deg,var(--coral),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+#price .sub{font:500 italic 40px/1.3 "Playfair Display",serif;color:#7A3A2C;margin-top:12px}
+.logo{position:absolute;left:0;top:150px;width:1080px;height:1080px}
+#url{position:absolute;left:0;width:1080px;top:880px;text-align:center;font:600 34px/1 Montserrat,sans-serif;
+  letter-spacing:.22em;color:#D9573A}
+.cap{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+.pill{position:absolute;left:90px;right:90px;bottom:680px;text-align:center}
+.pill .w{display:inline-block;font:700 64px/1.22 "Playfair Display",serif;padding:0 2px;
+  background:linear-gradient(90deg,var(--coral),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;
+  opacity:.32}
+.bub{display:inline-block;background:rgba(255,250,244,.94);border-radius:34px;padding:16px 34px 20px;
+  box-shadow:0 18px 50px rgba(150,60,30,.22)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="lydigital-reel" data-start="0" data-duration="43.0" data-fps="30" data-width="1080" data-height="1920">
+<div id="bg"></div>
+<video id="phone" class="clip card" src="phone-main.mp4" muted playsinline data-start="0" data-duration="29.0" data-media-start="0" data-track-index="1"></video>
+<div id="desk-scene" class="clip" data-start="29.0" data-duration="2.6" data-track-index="2" style="position:absolute;inset:0">
+  <div id="desk-tag"><span id="desk-tag-in">✦ asztali nézet ✦</span></div>
+</div>
+<video id="desk" class="clip" src="desk-sparkle.mp4" muted playsinline data-start="29.0" data-duration="2.6" data-media-start="0" data-track-index="3"></video>
+<video id="reprise" class="clip card" src="phone-reprise.mp4" muted playsinline data-start="31.6" data-duration="5.0" data-media-start="0" data-track-index="1"></video>
+<div id="price-scene" class="clip" data-start="31.6" data-duration="5.0" data-track-index="4" style="position:absolute;inset:0">
+  <div id="dim"></div>
+  <div id="price"><div class="box" id="price-box">
+    <div class="eb">a te szalonodra szabva</div>
+    <div class="num" id="price-num">70 000 Ft</div>
+    <div class="sub">a te szövegeiddel beállítva</div>
+  </div></div>
+</div>
+<div id="end-scene" class="clip" data-start="36.300000000000004" data-duration="6.7" data-track-index="5" style="position:absolute;inset:0">
+  <div id="end-bg" style="position:absolute;inset:0;background:radial-gradient(ellipse 900px 1300px at 50% 45%,#FEEEDC 0%,#FDE7CF 55%,#F9DABD 100%)"></div>
+  <img id="logo-word" class="logo" src="logo-word.png" alt="">
+  <img id="logo-flower" class="logo" src="logo-flower.png" alt="">
+  <div id="url">LYDIGITAL.HU</div>
+</div>
+<div id="cap0" class="clip cap" data-track-kind="captions" data-start="1.42" data-duration="1.0" data-track-index="9"><div class="pill" id="cp0"><span class="bub"><span class="w" id="c0w0">Íme</span> <span class="w" id="c0w1">a</span> <span class="w" id="c0w2">Bloom,</span></span></div></div>
+<div id="cap1" class="clip cap" data-track-kind="captions" data-start="2.34" data-duration="2.03" data-track-index="9"><div class="pill" id="cp1"><span class="bub"><span class="w" id="c1w0">egy</span> <span class="w" id="c1w1">weboldalsablon</span> <span class="w" id="c1w2">szépségszalonoknak.</span></span></div></div>
+<div id="cap2" class="clip cap" data-track-kind="captions" data-start="4.37" data-duration="1.08" data-track-index="9"><div class="pill" id="cp2"><span class="bub"><span class="w" id="c2w0">Elegáns,</span> <span class="w" id="c2w1">nőies,</span></span></div></div>
+<div id="cap3" class="clip cap" data-track-kind="captions" data-start="5.37" data-duration="2.0" data-track-index="9"><div class="pill" id="cp3"><span class="bub"><span class="w" id="c3w0">és</span> <span class="w" id="c3w1">azonnal</span> <span class="w" id="c3w2">személyes</span> <span class="w" id="c3w3">hangulatot</span> <span class="w" id="c3w4">teremt.</span></span></div></div>
+<div id="cap4" class="clip cap" data-track-kind="captions" data-start="7.54" data-duration="1.21" data-track-index="9"><div class="pill" id="cp4"><span class="bub"><span class="w" id="c4w0">A</span> <span class="w" id="c4w1">ferde</span> <span class="w" id="c4w2">futószalag</span></span></div></div>
+<div id="cap5" class="clip cap" data-track-kind="captions" data-start="8.67" data-duration="1.5" data-track-index="9"><div class="pill" id="cp5"><span class="bub"><span class="w" id="c5w0">sorolja</span> <span class="w" id="c5w1">a</span> <span class="w" id="c5w2">szolgáltatásokat.</span></span></div></div>
+<div id="cap6" class="clip cap" data-track-kind="captions" data-start="10.22" data-duration="1.53" data-track-index="9"><div class="pill" id="cp6"><span class="bub"><span class="w" id="c6w0">A</span> <span class="w" id="c6w1">kezelések</span> <span class="w" id="c6w2">íves</span> <span class="w" id="c6w3">kártyákon,</span></span></div></div>
+<div id="cap7" class="clip cap" data-track-kind="captions" data-start="11.67" data-duration="1.9" data-track-index="9"><div class="pill" id="cp7"><span class="bub"><span class="w" id="c7w0">egy</span> <span class="w" id="c7w1">pillantásra</span> <span class="w" id="c7w2">átláthatók.</span></span></div></div>
+<div id="cap8" class="clip cap" data-track-kind="captions" data-start="13.5" data-duration="1.77" data-track-index="9"><div class="pill" id="cp8"><span class="bub"><span class="w" id="c8w0">Az</span> <span class="w" id="c8w1">árlista</span> <span class="w" id="c8w2">a</span> <span class="w" id="c8w3">kedvencem:</span></span></div></div>
+<div id="cap9" class="clip cap" data-track-kind="captions" data-start="15.2" data-duration="1.25" data-track-index="9"><div class="pill" id="cp9"><span class="bub"><span class="w" id="c9w0">unalmas</span> <span class="w" id="c9w1">táblázat</span> <span class="w" id="c9w2">helyett</span></span></div></div>
+<div id="cap10" class="clip cap" data-track-kind="captions" data-start="16.37" data-duration="1.55" data-track-index="9"><div class="pill" id="cp10"><span class="bub"><span class="w" id="c10w0">lapozható</span> <span class="w" id="c10w1">kártyapakli.</span></span></div></div>
+<div id="cap11" class="clip cap" data-track-kind="captions" data-start="17.85" data-duration="1.92" data-track-index="9"><div class="pill" id="cp11"><span class="bub"><span class="w" id="c11w0">Jön</span> <span class="w" id="c11w1">a</span> <span class="w" id="c11w2">személyes</span> <span class="w" id="c11w3">bemutatkozás</span></span></div></div>
+<div id="cap12" class="clip cap" data-track-kind="captions" data-start="19.77" data-duration="1.63" data-track-index="9"><div class="pill" id="cp12"><span class="bub"><span class="w" id="c12w0">és</span> <span class="w" id="c12w1">a</span> <span class="w" id="c12w2">vendégvélemények</span> <span class="w" id="c12w3">helye.</span></span></div></div>
+<div id="cap13" class="clip cap" data-track-kind="captions" data-start="21.4" data-duration="2.05" data-track-index="9"><div class="pill" id="cp13"><span class="bub"><span class="w" id="c13w0">A</span> <span class="w" id="c13w1">végén</span> <span class="w" id="c13w2">időpontkérő</span> <span class="w" id="c13w3">űrlap,</span></span></div></div>
+<div id="cap14" class="clip cap" data-track-kind="captions" data-start="23.42" data-duration="1.13" data-track-index="9"><div class="pill" id="cp14"><span class="bub"><span class="w" id="c14w0">ahol</span> <span class="w" id="c14w1">a</span> <span class="w" id="c14w2">vendég</span> <span class="w" id="c14w3">a</span> <span class="w" id="c14w4">kezelést</span></span></div></div>
+<div id="cap15" class="clip cap" data-track-kind="captions" data-start="24.47" data-duration="1.03" data-track-index="9"><div class="pill" id="cp15"><span class="bub"><span class="w" id="c15w0">is</span> <span class="w" id="c15w1">kiválaszthatja.</span></span></div></div>
+<div id="cap16" class="clip cap" data-track-kind="captions" data-start="25.5" data-duration="1.75" data-track-index="9"><div class="pill" id="cp16"><span class="bub"><span class="w" id="c16w0">A</span> <span class="w" id="c16w1">menüből</span> <span class="w" id="c16w2">egyetlen</span> <span class="w" id="c16w3">koppintással</span></span></div></div>
+<div id="cap17" class="clip cap" data-track-kind="captions" data-start="27.17" data-duration="1.9" data-track-index="9"><div class="pill" id="cp17"><span class="bub"><span class="w" id="c17w0">bármelyik</span> <span class="w" id="c17w1">részre</span> <span class="w" id="c17w2">ugorhatsz.</span></span></div></div>
+<div id="cap18" class="clip cap" data-track-kind="captions" data-start="29.04" data-duration="1.16" data-track-index="9"><div class="pill" id="cp18"><span class="bub"><span class="w" id="c18w0">És</span> <span class="w" id="c18w1">figyeld</span> <span class="w" id="c18w2">a</span> <span class="w" id="c18w3">kurzort</span></span></div></div>
+<div id="cap19" class="clip cap" data-track-kind="captions" data-start="30.12" data-duration="1.3" data-track-index="9"><div class="pill" id="cp19"><span class="bub"><span class="w" id="c19w0">követő</span> <span class="w" id="c19w1">apró</span> <span class="w" id="c19w2">csillogást!</span></span></div></div>
+<div id="cap20" class="clip cap" data-track-kind="captions" data-start="31.42" data-duration="1.1" data-track-index="9"><div class="pill" id="cp20"><span class="bub"><span class="w" id="c20w0">Ha</span> <span class="w" id="c20w1">tetszik,</span></span></div></div>
+<div id="cap21" class="clip cap" data-track-kind="captions" data-start="32.44" data-duration="1.11" data-track-index="9"><div class="pill" id="cp21"><span class="bub"><span class="w" id="c21w0">a</span> <span class="w" id="c21w1">te</span> <span class="w" id="c21w2">szalonodra</span> <span class="w" id="c21w3">szabom</span></span></div></div>
+<div id="cap22" class="clip cap" data-track-kind="captions" data-start="33.47" data-duration="1.35" data-track-index="9"><div class="pill" id="cp22"><span class="bub"><span class="w" id="c22w0">70</span> <span class="w" id="c22w1">ezer</span> <span class="w" id="c22w2">forintért,</span></span></div></div>
+<div id="cap23" class="clip cap" data-track-kind="captions" data-start="34.82" data-duration="1.72" data-track-index="9"><div class="pill" id="cp23"><span class="bub"><span class="w" id="c23w0">a</span> <span class="w" id="c23w1">te</span> <span class="w" id="c23w2">szövegeiddel</span> <span class="w" id="c23w3">beállítva.</span></span></div></div>
+<div id="cap24" class="clip cap" data-track-kind="captions" data-start="36.67" data-duration="1.9" data-track-index="9"><div class="pill" id="cp24"><span class="bub"><span class="w" id="c24w0">A</span> <span class="w" id="c24w1">demót</span> <span class="w" id="c24w2">a</span> <span class="w" id="c24w3">bio</span> <span class="w" id="c24w4">linkben</span> <span class="w" id="c24w5">megtalálod.</span></span></div></div>
+<div id="cap25" class="clip cap" data-track-kind="captions" data-start="38.62" data-duration="1.68" data-track-index="9"><div class="pill" id="cp25"><span class="bub"><span class="w" id="c25w0">Ha</span> <span class="w" id="c25w1">érdekel,</span> <span class="w" id="c25w2">írj</span> <span class="w" id="c25w3">nyugodtan.</span></span></div></div>
+<audio id="vo" src="voice.wav" data-start="0" data-duration="41.1" data-track-index="10"></audio>
+</div>
+<script>
+const tl = gsap.timeline({paused:true});
+const CAPS = [{"i": 0, "s": 1.42, "e": 2.42, "wt": [1.5, 1.726, 1.896]}, {"i": 1, "s": 2.34, "e": 4.37, "wt": [2.42, 2.597, 3.262]}, {"i": 2, "s": 4.37, "e": 5.45, "wt": [4.45, 4.976]}, {"i": 3, "s": 5.37, "e": 7.37, "wt": [5.45, 5.577, 5.917, 6.342, 6.809]}, {"i": 4, "s": 7.54, "e": 8.75, "wt": [7.62, 7.776, 8.088]}, {"i": 5, "s": 8.67, "e": 10.17, "wt": [8.75, 9.092, 9.22]}, {"i": 6, "s": 10.22, "e": 11.75, "wt": [10.3, 10.443, 10.919, 11.158]}, {"i": 7, "s": 11.67, "e": 13.57, "wt": [11.75, 11.982, 12.677]}, {"i": 8, "s": 13.5, "e": 15.27, "wt": [13.58, 13.761, 14.242, 14.423]}, {"i": 9, "s": 15.2, "e": 16.45, "wt": [15.28, 15.624, 16.012]}, {"i": 10, "s": 16.37, "e": 17.92, "wt": [16.45, 17.015]}, {"i": 11, "s": 17.85, "e": 19.77, "wt": [17.93, 18.141, 18.299, 18.827]}, {"i": 12, "s": 19.77, "e": 21.4, "wt": [19.85, 19.998, 20.145, 20.981]}, {"i": 13, "s": 21.4, "e": 23.45, "wt": [21.48, 21.681, 22.084, 22.89]}, {"i": 14, "s": 23.42, "e": 24.55, "wt": [23.5, 23.679, 23.786, 24.037, 24.144]}, {"i": 15, "s": 24.47, "e": 25.5, "wt": [24.55, 24.696]}, {"i": 16, "s": 25.5, "e": 27.25, "wt": [25.58, 25.72, 26.092, 26.511]}, {"i": 17, "s": 27.17, "e": 29.07, "wt": [27.25, 27.829, 28.235]}, {"i": 18, "s": 29.04, "e": 30.2, "wt": [29.12, 29.255, 29.617, 29.752]}, {"i": 19, "s": 30.12, "e": 31.42, "wt": [30.2, 30.508, 30.728]}, {"i": 20, "s": 31.42, "e": 32.52, "wt": [31.5, 31.726]}, {"i": 21, "s": 32.44, "e": 33.55, "wt": [32.52, 32.638, 32.757, 33.191]}, {"i": 22, "s": 33.47, "e": 34.82, "wt": [33.55, 33.726, 34.02]}, {"i": 23, "s": 34.82, "e": 36.54, "wt": [34.9, 35.045, 35.189, 35.816]}, {"i": 24, "s": 36.67, "e": 38.57, "wt": [36.75, 36.884, 37.152, 37.286, 37.465, 37.822]}, {"i": 25, "s": 38.62, "e": 40.3, "wt": [38.7, 38.877, 39.348, 39.583]}];
+const T_DESK=29.0, T_REPRISE=31.6, T_END=36.6, DUR=43.0;
+
+// opening: the phone card settles in from a slight zoom
+tl.fromTo("#phone",{scale:1.06},{scale:1,duration:1.2,ease:"power3.out"},0);
+// phone card leaves for the desktop insert
+tl.to("#phone",{scale:.94,opacity:0,duration:.25,ease:"power2.in"},T_DESK-0.25);
+// desktop insert: pop in, slow push-in, out
+tl.fromTo("#desk",{scale:.86,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(1.6)"},T_DESK);
+tl.to("#desk",{scale:1.07,duration:2.0,ease:"none"},T_DESK+.35);
+tl.fromTo("#desk-tag-in",{y:20,opacity:0},{y:0,opacity:1,duration:.3,ease:"power2.out"},T_DESK+.1);
+tl.to(["#desk","#desk-tag-in"],{opacity:0,duration:.2},T_REPRISE-0.2);
+// reprise + price card
+tl.fromTo("#reprise",{scale:.94,opacity:0},{scale:1,opacity:1,duration:.35,ease:"power2.out"},T_REPRISE);
+tl.fromTo("#dim",{opacity:0},{opacity:1,duration:.4},T_REPRISE+.7);
+tl.fromTo("#price-box",{y:60,scale:.9,opacity:0},{y:0,scale:1,opacity:1,duration:.55,ease:"back.out(1.5)"},32.45);
+tl.fromTo("#price-num",{scale:1},{scale:1.07,duration:.25,yoyo:true,repeat:1,ease:"power2.out"},33.55);
+tl.to(["#reprise","#price-box","#dim"],{opacity:0,duration:.3,ease:"power2.in"},T_END-0.3);
+// end card: wordmark wipes in, the flower blooms, a slow breath to the end
+tl.fromTo("#end-bg",{opacity:0},{opacity:1,duration:.3},T_END-0.3);
+tl.fromTo("#logo-word",{clipPath:"inset(0% 100% 0% 0%)",y:24},{clipPath:"inset(0% 0% 0% 0%)",y:0,duration:1.1,ease:"power3.inOut"},T_END);
+tl.fromTo("#logo-flower",{scale:0,rotation:-25,opacity:0,transformOrigin:"78% 58%"},{scale:1,rotation:0,opacity:1,duration:1.0,ease:"back.out(1.7)"},T_END+0.85);
+tl.fromTo(".logo",{scale:1},{scale:1.04,duration:DUR-T_END-1.9,ease:"sine.inOut",transformOrigin:"50% 55%"},T_END+1.85);
+tl.fromTo("#url",{y:20,opacity:0},{y:0,opacity:1,duration:.5,ease:"power2.out"},T_END+1.5);
+
+// captions: group rises in, each word lights up as it is spoken
+for (const c of CAPS) {
+  const pill = "#cp"+c.i;
+  tl.fromTo(pill,{y:22,opacity:0},{y:0,opacity:1,duration:.18,ease:"power2.out"},c.s);
+  c.wt.forEach((t,j)=>{
+    const w = "#c"+c.i+"w"+j;
+    tl.fromTo(w,{opacity:.32,scale:1},{opacity:1,scale:1.08,duration:.12,ease:"power2.out"},t);
+    tl.to(w,{scale:1,duration:.18,ease:"power2.out"},t+.14);
+  });
+  tl.to(pill,{opacity:0,duration:.1,ease:"power2.in"},c.e-0.1);
+  tl.set(pill,{opacity:0},c.e);
+}
+window.__timelines = window.__timelines || {};
+window.__timelines["lydigital-reel"] = tl;
+</script>
+</body>
+</html>
